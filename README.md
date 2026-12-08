@@ -22,13 +22,6 @@ Bir arabanın teknik özelliklerinden (motor hacmi, beygir gücü, ağırlık, m
 
 Model 3, Model 2'nin ölçeklenmiş verilerle eğitilmiş hâlidir. Sonucu Model 2 ile aynı çıktı; bu beklenen bir durum, çünkü doğrusal regresyonun başarısı ölçeklemeden etkilenmez.
 
-## Geliştirilebilecekler
-
-- Model 1'de `car_ID` sütunu özellik olarak kaldı; fiyatla anlamlı bir ilişkisi olmadığı için çıkarılmalı.
-- Ölçekleme, eğitim/test ayrımından önce bütün veriye uygulandı; doğrusu ölçekleyiciyi sadece eğitim verisine göre ayarlamak.
-- Marka gibi sırası olmayan kategoriler için `LabelEncoder` yerine one-hot encoding daha uygun.
-- 205 satırlık küçük bir veri setinde tek bir test ayrımı yanıltıcı olabilir; çapraz doğrulama ve Ridge/Lasso ya da ağaç tabanlı modellerle karşılaştırma yapılabilir.
-
 ## Çalıştırma
 
 ```bash
